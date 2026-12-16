@@ -46,21 +46,6 @@ export default function Navbar() {
             <Link href="/" className="btn btn-ghost btn-sm navbar-search" style={{ fontSize: '0.8rem' }}>
               🔍 Cari Tools
             </Link>
-            <Link
-              href="https://trakteer.id/kalkuloka"
-              target="_blank"
-              rel="noopener noreferrer"
-              id="navbar-trakteer-btn"
-              className="btn btn-sm navbar-support"
-              style={{
-                background: 'linear-gradient(135deg, #FFAA00, #FF8C00)',
-                color: '#0A1729',
-                fontWeight: 700,
-                fontSize: '0.78rem',
-              }}
-            >
-              ☕ Dukung
-            </Link>
             {/* Mobile Hamburger */}
             <button
               className="btn btn-icon btn-secondary navbar-hamburger"

@@ -146,28 +146,6 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
-              <li style={{ marginTop: '0.5rem' }}>
-                <Link
-                  href="https://trakteer.id/kalkuloka"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  id="footer-trakteer-btn"
-                  style={{
-                    display: 'inline-flex',
-                    alignItems: 'center',
-                    gap: '0.35rem',
-                    padding: '0.45rem 0.9rem',
-                    background: 'linear-gradient(135deg, #FFAA00, #FF8C00)',
-                    color: '#0A1729',
-                    fontWeight: 700,
-                    fontSize: '0.8rem',
-                    borderRadius: '8px',
-                    textDecoration: 'none',
-                  }}
-                >
-                  ☕ Dukung Kalkuloka
-                </Link>
-              </li>
             </ul>
           </div>
         </div>
@@ -184,7 +162,7 @@ export default function Footer() {
           }}
         >
           <p style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
-            © {currentYear} Kalkuloka. Dukung kami agar bisa berkembang.
+            © {currentYear} Kalkuloka.
           </p>
           <p style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>
             ⚠️ Hasil kalkulasi bersifat estimasi. Konsultasikan dengan profesional untuk keputusan finansial penting.

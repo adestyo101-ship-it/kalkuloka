@@ -8,7 +8,6 @@ import InputNumber from '@/components/ui/InputNumber';
 import RelatedTools from '@/components/calculator/RelatedTools';
 import InfoSection from '@/components/calculator/InfoSection';
 import ShareResult from '@/components/calculator/ShareResult';
-import TrakteerCTA from '@/components/calculator/TrakteerCTA';
 
 const PERSEN_PRESETS = [25, 30, 50, 70, 80, 90];
 
@@ -278,7 +277,6 @@ export default function PlafondPinjamanPage() {
               <ShareResult title="Kalkulator Plafond Pinjaman" text={shareText} />
             </div>
 
-            <TrakteerCTA />
           </div>
 
           <RelatedTools currentSlug="kalkulator-plafond-pinjaman" />

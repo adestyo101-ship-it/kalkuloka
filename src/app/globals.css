@@ -876,7 +876,6 @@ a:hover { opacity: 0.8; }
   .btn-lg { white-space: normal; min-width: 0; padding: 0.875rem 1rem; line-height: 1.25; }
   .btn[id^='btn-reset'] { flex-shrink: 0; padding-left: 1rem; padding-right: 1rem; }
   .navbar-logo-img { height: 24px !important; }
-  .navbar-support { padding: 0.5rem 0.7rem; min-height: 36px; font-size: 0.72rem !important; }
   .result-grid { grid-template-columns: 1fr; }
 }
 

@@ -5,7 +5,6 @@ import { hitungUmur, hitungSelisihTanggal } from '@/lib/calculators/hitungUmur';
 import RelatedTools from '@/components/calculator/RelatedTools';
 import InfoSection from '@/components/calculator/InfoSection';
 import ShareResult from '@/components/calculator/ShareResult';
-import TrakteerCTA from '@/components/calculator/TrakteerCTA';
 
 const MODE_TABS = [
   { id: 'umur', label: '🎂 Hitung Umur' },
@@ -285,7 +284,6 @@ export default function HitungUmurPage() {
               <ShareResult title="Kalkulator Hitung Umur" text={shareText} />
             </div>
 
-            <TrakteerCTA />
           </div>
 
           <RelatedTools currentSlug="kalkulator-hitung-umur" />
@@ -324,7 +322,6 @@ export default function HitungUmurPage() {
               <ShareResult title="Selisih Tanggal" text={shareText} />
             </div>
 
-            <TrakteerCTA />
           </div>
 
           <RelatedTools currentSlug="kalkulator-hitung-umur" />
