@@ -130,6 +130,7 @@ export default function Footer() {
                 { href: '/', label: 'Beranda' },
                 { href: '/tentang', label: 'Tentang Kalkuloka' },
                 { href: '/artikel', label: 'Artikel & Panduan' },
+                { href: '/kebijakan-privasi', label: 'Kebijakan Privasi' },
               ].map((item) => (
                 <li key={item.href}>
                   <Link

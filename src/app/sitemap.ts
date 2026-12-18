@@ -12,6 +12,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly',
       priority: 1.0,
     },
+    {
+      url: `${BASE_URL}/kebijakan-privasi`,
+      lastModified: now,
+      changeFrequency: 'yearly' as const,
+      priority: 0.3,
+    },
     ...CATEGORIES.map((cat) => ({
       url: `${BASE_URL}/${cat.id}`,
       lastModified: now,
